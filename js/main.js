@@ -75,7 +75,7 @@
   document.querySelectorAll("[data-buy]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       var note = document.getElementById(btn.getAttribute("data-buy"));
-      if (note) note.textContent = "Online bestellen kan binnenkort. Vragen of nu al bestellen? Mail naar stan-zakelijk@hotmail.com.";
+      if (note) note.textContent = "Online bestellen kan binnenkort. Vragen of nu al bestellen? Mail naar R-s-handelsonderneming@hotmail.com.";
     });
   });
 
